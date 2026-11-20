@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Itrru — Café, Kitchen & Courtyard · Mahatma Nagar, Nashik</title>
+  <meta name="description" content="Itrru — where you come to be pampered. A warm café and kitchen in Mahatma Nagar, Nashik. Slow coffee, Sugar Drama desserts, Bite Rituals, and a courtyard built around a living tree." />
+  <meta name="theme-color" content="#0f2a22" />
+  <meta property="og:title" content="Itrru · Nashik" />
+  <meta property="og:description" content="Where you come to be pampered. Café · Kitchen · Courtyard in Mahatma Nagar, Nashik." />
+  <meta property="og:image" content="/images/facade.webp" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,50..100;1,9..144,300..800,50..100&family=Manrope:wght@400;500;600;700&family=Sacramento&family=Rozha+One&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="/images/lounge.webp" />
+</head>
+<body class="is-loading">
+
+  <!-- ============ INTRO: the green doors ============ -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro__wall">
+      <div class="intro__sign">इत्रु</div>
+      <div class="intro__lamp intro__lamp--l"><span></span></div>
+      <div class="intro__lamp intro__lamp--r"><span></span></div>
+      <div class="intro__portal">
+        <div class="intro__glow"></div>
+        <div class="intro__door intro__door--l">
+          <div class="door__glass"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="door__panel"></div>
+          <div class="door__handle"></div>
+        </div>
+        <div class="intro__door intro__door--r">
+          <div class="door__glass"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="door__panel"></div>
+          <div class="door__handle"></div>
+        </div>
+      </div>
+      <div class="intro__step"></div>
+      <div class="intro__meta">
+        <span class="intro__count"><b id="introCount">0</b>%</span>
+        <span>Mahatma Nagar · Nashik</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"><span class="cursor__label"></span></div></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" aria-label="Itrru home">
+      <svg viewBox="0 0 220 90" class="wordmark"><text x="6" y="70">Itrru</text></svg>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#story">Story</a>
+      <a href="#spaces">Spaces</a>
+      <a href="#cup">Coffee</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="nav__right">
+      <span class="status" id="status"><i></i><span>Checking hours…</span></span>
+      <a href="#visit" class="btn btn--brass magnetic" data-cursor="Book">Reserve</a>
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <nav>
+      <a href="#story"><small>01</small>Story</a>
+      <a href="#spaces"><small>02</small>Spaces</a>
+      <a href="#cup"><small>03</small>Coffee</a>
+      <a href="#menu"><small>04</small>Menu</a>
+      <a href="#gallery"><small>05</small>Gallery</a>
+      <a href="#visit"><small>06</small>Visit</a>
+    </nav>
+    <p class="drawer__foot">Bodhale Building, next to Cricket Ground<br/>Mahatma Nagar, Nashik · <a href="tel:+917758804955">+91 77588 04955</a></p>
+  </div>
+
+  <main id="top">
+
+    <!-- ============ HERO: arch that opens ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__pin">
+        <svg class="hero__ghost" viewBox="0 0 900 360" aria-hidden="true"><text x="50%" y="74%" text-anchor="middle">Itrru</text></svg>
+        <div class="hero__arch" id="heroArch">
+          <img src="/images/lounge.webp" alt="Warm interior of Itrru with wooden chairs, brass pendant lights and tall windows" />
+          <div class="hero__archShade"></div>
+        </div>
+        <p class="eyebrow hero__eyebrow"><span>Café</span><span>·</span><span>Kitchen</span><span>·</span><span>Courtyard</span></p>
+        <div class="hero__copy">
+          <h1 class="hero__title">
+            <span class="line line--a"><span>Where you come</span></span>
+            <span class="line line--b"><span>to be <em>pampered</em></span></span>
+          </h1>
+        </div>
+        <div class="hero__side hero__side--l">
+          <p>Slow coffee, Sugar Drama &amp; a courtyard built around a living tree.</p>
+        </div>
+        <div class="hero__side hero__side--r">
+          <p>Mahatma Nagar<br/>Nashik</p>
+        </div>
+        <div class="badge" aria-hidden="true">
+          <svg viewBox="0 0 200 200">
+            <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
+            <text><textPath href="#circ">Kyuki tum ho to hum hai ✦ Itrru Nashik ✦ </textPath></text>
+          </svg>
+          <span class="badge__core">इत्रु</span>
+        </div>
+        <div class="hero__scroll" aria-hidden="true"><span>Step inside</span><i></i></div>
+        <div class="hero__reveal">
+          <p class="eyebrow">Find your favourite corner</p>
+          <h2>Order what you love.<br/><em>Stay a little longer than planned.</em></h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Bite Rituals</span><b>✦</b><span>Toast, Please</span><b>✦</b><span>Full Commitment</span><b>✦</b><span>Sugar Drama</span><b>✦</b><span>Cloud Honey Espresso</span><b>✦</b><span>Zaffran Masala Chai</span><b>✦</b>
+        <span>Bite Rituals</span><b>✦</b><span>Toast, Please</span><b>✦</b><span>Full Commitment</span><b>✦</b><span>Sugar Drama</span><b>✦</b><span>Cloud Honey Espresso</span><b>✦</b><span>Zaffran Masala Chai</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- ============ STORY ============ -->
+    <section class="story" id="story">
+      <div class="story__inner">
+        <p class="eyebrow eyebrow--dark">01 — The idea</p>
+        <p class="story__text" id="storyText">More than a café, Itrru is a space built to be <em>felt</em>. Thoughtfully crafted food, handcrafted beverages, and rooms designed for comfort, warmth and connection, the kind of place where the chai arrives before you've finished deciding, and nobody is in a hurry.</p>
+        <div class="story__sign">
+          <span class="story__dev">इत्रु</span>
+          <span class="story__script">Kyuki tum ho to hum hai</span>
+        </div>
+      </div>
+      <figure class="story__float story__float--a" data-speed="-0.18"><img src="/images/window-seats-sm.webp" alt="Window seats bathed in afternoon light" loading="lazy" /></figure>
+      <figure class="story__float story__float--b" data-speed="0.14"><img src="/images/cappuccino-sm.webp" alt="Cappuccino with latte art beside a brass table lamp" loading="lazy" /></figure>
+      <figure class="story__float story__float--c" data-speed="-0.08"><img src="/images/table-detail-sm.webp" alt="Courtyard table with bougainvillea" loading="lazy" /></figure>
+
+      <ul class="facts">
+        <li><b data-count="4.5" data-dec="1">0</b><span>Google rating<br/>from 86 reviews</span></li>
+        <li><b>11<small>am</small>–11:30<small>pm</small></b><span>Open daily,<br/>lunch to late</span></li>
+        <li><b>₹<span data-count="1200">0</span></b><span>Average for two,<br/>taxes included</span></li>
+        <li><b data-count="70" data-suffix="+">0</b><span>Plates, brews<br/>&amp; signature sips</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ SPACES (horizontal) ============ -->
+    <section class="spaces" id="spaces">
+      <div class="spaces__pin">
+        <div class="spaces__progress"><i id="spacesBar"></i></div>
+        <p class="eyebrow spaces__label">02 — The spaces</p>
+        <div class="spaces__track" id="spacesTrack">
+          <article class="space space--arch">
+            <div class="space__img"><img src="/images/facade.webp" alt="Itrru's bottle-green facade with brass lamps and wooden doors" loading="lazy" /></div>
+            <div class="space__txt"><span class="space__num">01</span><h3>The Threshold</h3><p>Bottle-green walls, brass lamps and a pair of honey-wood doors. The first thing you notice is how quiet the street gets.</p></div>
+          </article>
+          <article class="space">
+            <div class="space__img"><img src="/images/green-doors.webp" alt="Folding wooden glass doors set into a green wall above grass planters" loading="lazy" /></div>
+            <div class="space__txt"><span class="space__num">02</span><h3>The Folding Doors</h3><p>Glass doors that fold right back, so the green outside and the warm light inside spill into each other.</p></div>
+          </article>
+          <article class="space">
+            <div class="space__img"><img src="/images/gallery-wall.webp" alt="A salon wall crowded with framed artworks above a wooden booth" loading="lazy" /></div>
+            <div class="space__txt"><span class="space__num">03</span><h3>The Salon</h3><p>A wall of frames, walnut tables and low amber light. Come for a coffee, stay for the whole afternoon.</p></div>
+          </article>
+          <article class="space space--arch">
+            <div class="space__img"><img src="/images/window-seats.webp" alt="Cushioned chairs beside tall wooden windows looking out onto greenery" loading="lazy" /></div>
+            <div class="space__txt"><span class="space__num">04</span><h3>The Window Seats</h3><p>Tall wooden windows, soft chairs and a view of the trees. The best seat for a slow read and a second cup.</p></div>
+          </article>
+          <article class="space">
+            <div class="space__img"><img src="/images/dining-bar.webp" alt="A long dining table under pendant lights with the bar counter behind" loading="lazy" /></div>
+            <div class="space__txt"><span class="space__num">05</span><h3>The Long Table</h3><p>Pendant lights, a long walnut table and room for everyone. Made for birthdays, catch-ups and Sunday lunches.</p></div>
+          </article>
+          <article class="space">
+            <div class="space__img"><img src="/images/bar-counter.webp" alt="Curved wooden bar with brass stools over patterned cement tiles" loading="lazy" /></div>
+            <div class="space__txt"><span class="space__num">06</span><h3>The Bar</h3><p>Patterned cement tiles, brass stools and a curved counter where the pour-overs happen slowly, on purpose.</p></div>
+          </article>
+          <article class="space">
+            <div class="space__img"><img src="/images/coffee-corner.webp" alt="Wood-panelled coffee corner with grinders on a shelf and patterned tiles" loading="lazy" /></div>
+            <div class="space__txt"><span class="space__num">07</span><h3>The Coffee Corner</h3><p>Wood panelling, grinders on the shelf and the smell of fresh espresso. This is where every cup begins.</p></div>
+          </article>
+          <article class="space space--arch">
+            <div class="space__img"><img src="/images/courtyard-tree.webp" alt="A courtyard table beneath a large tree growing through a glass pergola" loading="lazy" /></div>
+            <div class="space__txt"><span class="space__num">08</span><h3>The Courtyard</h3><p>A living tree grows right through the glass roof. Dappled light by day, lanterns by night.</p></div>
+          </article>
+          <article class="space">
+            <div class="space__img"><img src="/images/courtyard.webp" alt="Green outdoor chairs under a glass pergola beside a vertical garden" loading="lazy" /></div>
+            <div class="space__txt"><span class="space__num">09</span><h3>The Garden Tables</h3><p>Green chairs, a wall of plants and open sky through the glass. Afternoon chai tastes better out here.</p></div>
+          </article>
+          <article class="space">
+            <div class="space__img"><img src="/images/stone-basin.webp" alt="Hand-carved stone basin on a live-edge wooden counter" loading="lazy" /></div>
+            <div class="space__txt"><span class="space__num">10</span><h3>The Details</h3><p>Carved stone basins, glazed tiles, live-edge wood. Every corner was built to be noticed.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE CUP (Three.js) ============ -->
+    <section class="cup" id="cup">
+      <div class="cup__stage">
+        <canvas id="cupCanvas" aria-label="Interactive 3D coffee cup — drag to rotate"></canvas>
+        <p class="cup__hint"><span>⟲</span> Drag to turn the cup</p>
+      </div>
+      <div class="cup__copy">
+        <p class="eyebrow">03 — The coffee bar</p>
+        <h2 class="h-display">Brewed for<br/><em>lingering</em></h2>
+        <p class="cup__lede">Pulled slow, poured with care. Pick a favourite and watch it fill your cup.</p>
+        <ul class="brews" id="brews">
+          <li class="is-active" data-brew="cappuccino"><span>Cappuccino</span><i></i><b>₹240</b></li>
+          <li data-brew="vietnamese"><span>Vietnamese Coffee <small>guest favourite</small></span><i></i><b>₹260</b></li>
+          <li data-brew="cloud"><span>Cloud Honey Espresso <small>guest favourite</small></span><i></i><b>₹250</b></li>
+          <li data-brew="matcha"><span>Vanilla Sea Salt Matcha</span><i></i><b>₹350</b></li>
+          <li data-brew="chai"><span>Zaffran Masala Chai</span><i></i><b>₹150</b></li>
+          <li data-brew="chocolate"><span>Hot Chocolate</span><i></i><b>₹220</b></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SIGNATURE PLATES (stacked cards) ============ -->
+    <section class="plates" id="plates">
+      <div class="plates__head">
+        <p class="eyebrow eyebrow--dark">Signature plates</p>
+        <h2 class="h-display h-display--dark">Made to be<br/><em>talked about</em></h2>
+      </div>
+      <div class="plates__stack">
+        <article class="plate" style="--c:#123a2f">
+          <div class="plate__img tilt"><img src="/images/citrus-and-sea.webp" alt="Grilled salmon fillet with citrus and greens on a pink ceramic plate" loading="lazy" /></div>
+          <div class="plate__txt"><span class="plate__cat">Full Commitment</span><h3>Citrus &amp; Sea</h3><p>A premium salmon plate with a bright citrus-led sauce, fennel and orange salad.</p><b class="plate__price">₹1,100</b></div>
+        </article>
+        <article class="plate" style="--c:#4a2c1b">
+          <div class="plate__img tilt"><img src="/images/tiramisu.webp" alt="A slice of tiramisu on a ribbed ceramic plate" loading="lazy" /></div>
+          <div class="plate__txt"><span class="plate__cat">Sugar Drama</span><h3>Classic Tiramisu</h3><p>Coffee-soaked layers, mascarpone cream and cocoa. A reviewer favourite for a reason.</p><b class="plate__price">₹450</b></div>
+        </article>
+        <article class="plate" style="--c:#6b3a2a">
+          <div class="plate__img tilt"><img src="/images/chocolate-affair.webp" alt="Dark chocolate dessert with a scoop of gelato on a gold-rimmed plate" loading="lazy" /></div>
+          <div class="plate__txt"><span class="plate__cat">Sugar Drama</span><h3>The Chocolate Affair</h3><p>Made for dark chocolate loyalists, served with a slow-melting scoop of gelato.</p><b class="plate__price">₹300</b></div>
+        </article>
+        <article class="plate" style="--c:#7a2d2a">
+          <div class="plate__img tilt"><img src="/images/signature-sip.webp" alt="A layered ruby mocktail with a mint sprig" loading="lazy" /></div>
+          <div class="plate__txt"><span class="plate__cat">Signature Sips</span><h3>Brazilian Cherry Lemonade</h3><p>Bright cherry, a tropical twist, and the reason the courtyard gets busy at 4 pm.</p><b class="plate__price">₹250</b></div>
+        </article>
+        <article class="plate" style="--c:#8b5a23">
+          <div class="plate__img tilt"><img src="/images/devils-wings.webp" alt="Crispy chicken glazed in a dark barbecue sauce with lime and a dip" loading="lazy" /></div>
+          <div class="plate__txt"><span class="plate__cat">Bite Rituals</span><h3>Devil’s Wings</h3><p>Crispy chicken wings in a fiery barbecue house sauce. Order two plates; you'll want to.</p><b class="plate__price">₹320</b></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="menu" id="menu">
+      <div class="tiles tiles--top" aria-hidden="true"></div>
+      <div class="menu__inner">
+        <div class="menu__head">
+          <p class="eyebrow">04 — The menu</p>
+          <h2 class="h-display">Read it slowly.<br/><em>Order generously.</em></h2>
+          <div class="menu__controls">
+            <div class="seg" role="tablist" aria-label="Menu type">
+              <button class="is-on" data-kind="food" role="tab" aria-selected="true">Kitchen</button>
+              <button data-kind="drink" role="tab" aria-selected="false">Bar &amp; Brews</button>
+              <span class="seg__pill"></span>
+            </div>
+            <label class="vegtoggle"><input type="checkbox" id="vegOnly" /><span class="vegtoggle__box"><i></i></span>Veg only</label>
+          </div>
+        </div>
+        <div class="menu__tabs" id="menuTabs" role="tablist" aria-label="Menu sections"></div>
+        <div class="menu__body">
+          <div class="menu__title" id="menuTitle"></div>
+          <ul class="menu__list" id="menuList"></ul>
+        </div>
+        <p class="menu__note">Prices inclusive of all taxes. Menu transcribed from Itrru's published menu and may change. <span class="mk mk--v"></span> Veg <span class="mk mk--n"></span> Non-veg</p>
+      </div>
+      <div class="menu__preview" id="menuPreview" aria-hidden="true"><img alt="" /></div>
+      <div class="tiles tiles--bottom" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ GALLERY WALL ============ -->
+    <section class="gallery" id="gallery">
+      <div class="gallery__head">
+        <p class="eyebrow">05 — The gallery wall</p>
+        <h2 class="h-display">Hung salon-style,<br/><em>like our walls</em></h2>
+        <p class="gallery__sub">Move around: every frame sits at its own depth. Tap one to step closer.</p>
+      </div>
+      <div class="wall" id="wall">
+        <div class="wall__inner" id="wallInner"></div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="love" id="love">
+      <div class="love__score">
+        <div class="love__num"><span data-count="4.5" data-dec="1">0</span></div>
+        <div class="love__stars" aria-label="4.5 out of 5 stars"><i></i><i></i><i></i><i></i><i class="half"></i></div>
+        <p>On Google, from 86 reviews</p>
+      </div>
+      <div class="love__copy">
+        <p class="eyebrow eyebrow--dark">What guests keep coming back for</p>
+        <h2 class="h-display h-display--dark">Warm, cozy<br/><em>&amp; a little bit classy</em></h2>
+        <ul class="chips">
+          <li>Vietnamese Coffee</li><li>Cloud Honey Espresso</li><li>The salmon</li><li>Kheema</li><li>Tiramisu</li>
+          <li>Indoor &amp; courtyard seating</li><li>Fast, attentive service</li><li>Fair prices</li><li>Valet parking</li>
+        </ul>
+        <p class="love__src">Summarised from public Google reviews.</p>
+      </div>
+    </section>
+
+    <!-- ============ VISIT + RESERVE ============ -->
+    <section class="visit" id="visit">
+      <div class="visit__grid">
+        <div class="visit__info">
+          <p class="eyebrow">06 — Come over</p>
+          <h2 class="h-display">Your table<br/><em>is waiting</em></h2>
+          <dl class="visit__dl">
+            <div><dt>Find us</dt><dd>Bodhale Building, next to Cricket Ground,<br/>Mahatma Nagar, College Road, Nashik</dd></div>
+            <div><dt>Hours</dt><dd>Every day, 11:00 am – 11:30 pm</dd></div>
+            <div><dt>Call</dt><dd><a href="tel:+917758804955" class="ulink">+91 77588 04955</a></dd></div>
+          </dl>
+          <ul class="amen">
+            <li>Valet parking</li><li>Courtyard seating</li><li>Wi-Fi</li><li>Work friendly</li><li>Family &amp; kids</li><li>Step-free entry</li>
+          </ul>
+          <div class="map">
+            <iframe title="Map to Itrru, Mahatma Nagar, Nashik" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Itrru%2C%20Mahatma%20Nagar%2C%20Nashik&z=16&output=embed"></iframe>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=Itrru%20Mahatma%20Nagar%20Nashik" target="_blank" rel="noopener">Get directions ↗</a>
+          </div>
+        </div>
+
+        <form class="reserve" id="reserve" novalidate>
+          <div class="reserve__ticket">
+            <div class="reserve__top">
+              <span class="reserve__logo">Itrru</span>
+              <span class="reserve__no">Table request</span>
+            </div>
+            <fieldset>
+              <legend>Guests</legend>
+              <div class="stepper">
+                <button type="button" data-step="-1" aria-label="Fewer guests">−</button>
+                <output id="guests">2</output>
+                <button type="button" data-step="1" aria-label="More guests">+</button>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Day</legend>
+              <div class="days" id="days"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Time</legend>
+              <div class="times" id="times"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Where would you like to sit?</legend>
+              <div class="seats" id="seats">
+                <button type="button" class="is-on">The Salon</button>
+                <button type="button">Courtyard</button>
+                <button type="button">At the bar</button>
+              </div>
+            </fieldset>
+            <div class="reserve__perf" aria-hidden="true"></div>
+            <p class="reserve__summary" id="summary"></p>
+            <a class="btn btn--brass btn--block magnetic" id="reserveCall" href="tel:+917758804955" data-cursor="Call">Call to confirm your table</a>
+            <p class="reserve__fine">Reservations are confirmed over the phone. Mention your preferences when you call.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot">
+    <div class="foot__tiles tiles" aria-hidden="true"></div>
+    <svg class="foot__mark" viewBox="0 0 900 330" aria-label="Itrru"><text x="50%" y="76%" text-anchor="middle">Itrru</text></svg>
+    <p class="foot__tag">Where you come to be pampered <span>💌</span></p>
+    <div class="foot__row">
+      <div>
+        <h4>Visit</h4>
+        <p>Bodhale Building, next to Cricket Ground<br/>Mahatma Nagar, Nashik</p>
+      </div>
+      <div>
+        <h4>Open</h4>
+        <p>Daily · 11 am – 11:30 pm</p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <p><a class="ulink" href="https://www.instagram.com/itrru.nashik/" target="_blank" rel="noopener">Instagram</a> · <a class="ulink" href="https://www.zomato.com/nashik/itrru-college-road" target="_blank" rel="noopener">Zomato</a></p>
+      </div>
+    </div>
+    <p class="foot__fine">© Itrru, Nashik. A concept website. Photography from Itrru's public listings.</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" aria-label="Close">×</button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
